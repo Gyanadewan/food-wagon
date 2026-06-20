@@ -1,30 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Food wagon project</title>
- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20,400,0,0&icon_names=search" />
-</head>
-<body>
-     <header>
-        <nav class="flex justify-between items-center max-w-5xl mx-auto bg-slate-50 p-3 rounded-sm">
-             <h3 class="text-2xl font-bold"> <span class="text-yellow-600">food</span><span class="text-yellow-300">wagon</span></h3>
-             <p>Deliver: Current Location Chittagong</p>
-        <div class="space-x-3">
-          <span class="font-semibold inline-flex items-center gap-1">
-       <span class="material-symbols-outlined">
-      search
-    </span>
-    Search Food
-   </span>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food wagon project</title>
 
-  <button class="text-yellow-500 font-bold bg-white shadow-md rounded-md px-3 py-1">
-    Login
-  </button>
-</div>
-        </nav>
-     </header>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- ✅ Correct single Material Symbols link -->
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+<body>
+  <header class="bg-slate-50">
+    <nav class="flex justify-between items-center max-w-5xl mx-auto  p-3 rounded-sm">
+
+      <!-- Logo -->
+      <h3 class="font-bold inline-flex items-center gap-1">
+        <span class="material-symbols-outlined  text-yellow-500" style="font-size:30px;">
+        local_shipping
+        </span>
+        <span class="text-yellow-600 text-2xl ">food</span>
+        <span class="text-yellow-300 text-2xl ">wagon</span>
+      </h3>
+
+      <!-- Location -->
+      <p class="inline-flex"> <span class="font-semibold">Deliver:</span> <span class="material-symbols-outlined text-yellow-500 ">
+       location_on
+   </span> Current Location Chittagong</p>
+
+      <!-- Icons + Buttons -->
+      <div class="space-x-3">
+
+        <!-- Search -->
+        <span class="font-semibold inline-flex items-center gap-1">
+          <span class="material-symbols-outlined text-yellow-500">
+            search
+          </span>
+          Search Food
+        </span>
+
+        <!-- Login Button -->
+        <button class="text-yellow-500 font-bold  shadow-md shadow-orange-200 rounded-md px-3 py-1 inline-flex items-center gap-1">
+          <span class="material-symbols-outlined">
+            person
+          </span>
+          Login
+        </button>
+
+      </div>
+
+    </nav>
+  </header>
+
+  <section class="bg-yellow-500 ">
+         <div class="flex justify-between items-center max-w-5xl mx-auto  ">
+             <div class="">
+             <h1 class="text-3xl font-bold text-white">Are you Starving?</h1>
+             <p class="text-gray-600">Within a few clicks, find meals that are accesible near you </p>
+
+               <div class="bg-slate-50  rounded-md p-6">
+                <div class="flex space-x-5 shadow-sm">
+                  <button class="bg-orange-100 rounded-sm px-2 py-1 inline-flex gap-1">
+                <span class="material-symbols-outlined text-orange-400  font-bold">
+                two_wheeler
+               </span>
+               <span class="text-orange-400 font-bold"> Delivery</span></button>
+               <div class="inline-flex ">
+                   <button class="text-gray-300 flex items-center gap-1"><span class="material-symbols-outlined">
+                  local_mall
+                  </span> <span>Pickup</span></button>
+               </div>
+                </div>
+                   <div class="bg-slate-100 mt-2 inline-flex gap-1 px-2 py-1">
+                    <span class="material-symbols-outlined text-orange-300" style="font-weight: bold;">
+                     location_on
+                     </span>
+                    <input placeholder="Enter your address" type="text">
+                    </div>
+              </div>
+               
+              </div>
+             
+          <div>
+                 <img class="w-96 mr-20 p-5 rounded-md" src="images/image.png" alt="">
+          </div>
+         </div>
+         
+  </section>
 </body>
 </html>
