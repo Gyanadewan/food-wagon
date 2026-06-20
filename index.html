@@ -21,8 +21,8 @@
         <span class="material-symbols-outlined  text-yellow-500" style="font-size:30px;">
         local_shipping
         </span>
-        <span class="text-yellow-600 text-2xl ">food</span>
-        <span class="text-yellow-300 text-2xl ">wagon</span>
+        <span class="text-yellow-600 text-2xl  hover:text-violet-500 ">food</span>
+        <span class="text-yellow-300 text-2xl  hover:text-orange-600">wagon</span>
       </h3>
 
       <!-- Location -->
@@ -34,15 +34,16 @@
       <div class="space-x-3">
 
         <!-- Search -->
-        <span class="font-semibold inline-flex items-center gap-1">
-          <span class="material-symbols-outlined text-yellow-500">
+        <span class="font-semibold inline-flex items-center gap-1 ">
+          <span class="material-symbols-outlined text-yellow-500 hover:text-orange-500">
             search
           </span>
-          Search Food
+          <span class="hover:text-orange-500"> Search Food</span>
+         
         </span>
 
         <!-- Login Button -->
-        <button class="text-yellow-500 font-bold  shadow-md shadow-orange-200 rounded-md px-3 py-1 inline-flex items-center gap-1">
+        <button class="text-yellow-500 font-bold  shadow-md shadow-orange-200 rounded-md px-3 py-1 inline-flex items-center gap-1 hover:scale-80 transition duration-500">
           <span class="material-symbols-outlined">
             person
           </span>
@@ -73,21 +74,37 @@
                   </span> <span>Pickup</span></button>
                </div>
                 </div>
-                   <div class="bg-slate-100 mt-2 inline-flex gap-1 px-2 py-1">
+               <div class="flex gap-3">
+                     <div class="bg-slate-100  mt-2 inline-flex items-center gap-1 px-2 py-1">
                     <span class="material-symbols-outlined text-orange-300" style="font-weight: bold;">
                      location_on
                      </span>
                     <input placeholder="Enter your address" type="text">
+                    
                     </div>
+                     <div class="m-2">
+                           <button class="bg-orange-400 text-white font-medium rounded-md px-3 py-1 inline-flex  hover:bg-fuchsia-500 hover:text-black transition duration-500 hover:scale-105"> 
+                            <span class="material-symbols-outlined ">
+                             search </span>
+                           <span>Find food</span></button>
+                     </div>
+               </div>
               </div>
                
               </div>
              
           <div>
-                 <img class="w-96 mr-20 p-5 rounded-md" src="images/image.png" alt="">
+               <img class="w-96  p-5 rounded-md" src="images/image.png" alt="">
           </div>
          </div>
+
+            <section class="bg-sky-200">
+               <div id="foodCard-container" class=" max-w-5xl mx-auto grid grid-cols-3 gap-3 ">
+            
+             </div>
+            </section>
          
   </section>
+  <script src="index.js"></script>
 </body>
 </html>

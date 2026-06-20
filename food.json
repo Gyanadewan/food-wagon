@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Cheese Burger",
+    "price": 250,
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd",
+    "category": "Burger",
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "name": "Pepperoni Pizza",
+    "price": 450,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591",
+    "category": "Pizza",
+    "rating": 4.7
+  },
+  {
+    "id": 3,
+    "name": "Chicken Biryani",
+    "price": 320,
+    "image": "https://images.unsplash.com/photo-1701579231305-d84d8af9a3fd",
+    "category": "Biryani",
+    "rating": 4.9
+  },
+  {
+    "id": 4,
+    "name": "Club Sandwich",
+    "price": 180,
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af",
+    "category": "Sandwich",
+    "rating": 4.5
+  },
+  {
+    "id": 5,
+    "name": "Fried Chicken",
+    "price": 280,
+    "image": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58",
+    "category": "Chicken",
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "name": "Creamy Pasta",
+    "price": 350,
+    "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9",
+    "category": "Pasta",
+    "rating": 4.4
+  }
+]
