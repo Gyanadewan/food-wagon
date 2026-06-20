@@ -7,7 +7,9 @@
 
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
-  <!-- ✅ Correct single Material Symbols link -->
+   <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
 </head>
@@ -26,7 +28,7 @@
       </h3>
 
       <!-- Location -->
-      <p class="inline-flex"> <span class="font-semibold">Deliver:</span> <span class="material-symbols-outlined text-yellow-500 ">
+      <p class="hidden md:flex items-center"> <span class="font-semibold">Deliver:</span> <span class="material-symbols-outlined text-yellow-500 ">
        location_on
    </span> Current Location Chittagong</p>
 
@@ -34,7 +36,7 @@
       <div class="space-x-3">
 
         <!-- Search -->
-        <span class="font-semibold inline-flex items-center gap-1 ">
+        <span class="font-semibold items-center gap-1 hidden md:inline-flex ">
           <span class="material-symbols-outlined text-yellow-500 hover:text-orange-500">
             search
           </span>
@@ -56,8 +58,8 @@
   </header>
 
   <section class="bg-yellow-500 ">
-         <div class="flex justify-between items-center max-w-5xl mx-auto  ">
-             <div class="">
+         <div class=" flex flex-col md:flex-row justify-between  items-center max-w-5xl mx-auto   ">
+             <div >
              <h1 class="text-3xl font-bold text-white">Are you Starving?</h1>
              <p class="text-gray-600">Within a few clicks, find meals that are accesible near you </p>
 
@@ -74,7 +76,7 @@
                   </span> <span>Pickup</span></button>
                </div>
                 </div>
-               <div class="flex gap-3">
+               <div class="flex flex-col sm:flex-row gap-3">
                      <div class="bg-slate-100  mt-2 inline-flex items-center gap-1 px-2 py-1">
                     <span class="material-symbols-outlined text-orange-300" style="font-weight: bold;">
                      location_on
@@ -98,13 +100,44 @@
           </div>
          </div>
 
-            <section class="bg-sky-200">
-               <div id="foodCard-container" class=" max-w-5xl mx-auto grid grid-cols-3 gap-3 ">
+            <section class="bg-sky-200  py-5 ">
+               <h1 class="text-center text-3xl mt-10 font-bold text-blue-600">Food Items All</h1>
+               <div id="foodCard-container" class=" max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3  gap-5">
             
              </div>
             </section>
-         
   </section>
+              
+            <!----This footer-->
+     <footer class=" bg-yellow-200  footer max-w-5xl mx-auto sm:footer-horizontal bg-base-200 text-base-content p-10 mt-5">
+     <nav>
+    <h6 class="footer-title">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  
+  <nav>
+    <h6 class="footer-title">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+  <form>
+    <h6 class="footer-title">Newsletter</h6>
+    <fieldset class="w-80">
+      <label>Enter your email address</label>
+      <div class="join">
+        <input
+          type="text"
+          placeholder="username@site.com"
+          class="input input-bordered join-item" />
+        <button class="btn btn-primary join-item">Subscribe</button>
+      </div>
+    </fieldset>
+  </form>
+</footer>
   <script src="index.js"></script>
 </body>
 </html>
