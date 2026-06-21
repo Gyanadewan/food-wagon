@@ -12,27 +12,40 @@
 <body class="bg-yellow-100">
       <div class="flex justify-center items-center h-screen ">
         
-     <form class=" bg-purple-500 w-80 p-6 rounded-lg space-y-4 shadow-lg hover:shadow-red-400 border border-red-200" action="">
+        <div class="bg-purple-500 w-80 p-6 rounded-lg space-y-4 shadow-lg hover:shadow-red-400 border border-red-200">
+            <form class=" " action="">
       <input
         class="w-full p-3 border border-blue-400 rounded"
         type="email"
         placeholder="Email"
     >
-
+    <br>
+    <br>
      <input
         class="w-full p-3 border border-blue-400 rounded"
         type="password"
         placeholder="Password"
      >
-        <button class="text-yellow-500 bg-cyan-300 font-bold  shadow-md shadow-orange-200 rounded-md px-3 py-1 inline-flex items-center gap-1 hover:scale-80 transition duration-500">
+     
+     </form>
+      <div class="flex gap-5">
+         <button class="text-yellow-500 bg-cyan-300 font-bold  shadow-md shadow-orange-200 rounded-md px-3 py-1 inline-flex items-center gap-1 hover:scale-80 transition duration-500">
           <span class="material-symbols-outlined">
             person
           </span>
           Login
         </button>
-     </form>
+
+          <button onclick="handleGobackBtn()" class="text-white bg-red-300 font-bold  shadow-md shadow-orange-200 rounded-md px-3 py-1 inline-flex items-center gap-1 hover:scale-80 transition duration-500">
+        <span class="material-symbols-outlined">
+          logout
+           </span>
+          Go back
+        </button>
+      </div>
+        </div> 
       
       </div>
-
+       <script src="login.js"></script>
 </body>
 </html>
