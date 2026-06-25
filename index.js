@@ -33,7 +33,7 @@ const showFoodData = (data) =>{
           ৳${food.price}
         </p>
 
-        <button class="w-full hover:bg-purple-500 hover:text-white transition duration-700 hover:scale-105  mt-4 bg-yellow-400 py-2 rounded-lg font-semibold">
+        <button onclick="orderHandler()" class="w-full hover:bg-purple-500 hover:text-white transition duration-700 hover:scale-105  mt-4 bg-yellow-400 py-2 rounded-lg font-semibold">
           Order Now
         </button>
       </div>
@@ -41,4 +41,9 @@ const showFoodData = (data) =>{
       foodCardContainer.appendChild(div)
    });
    
+}
+
+
+const orderHandler=()=>{
+   window.location.href = "login.html";
 }
