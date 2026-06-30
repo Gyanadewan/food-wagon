@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-blue-300">
+
+<section class="py-16">
+  <div class="max-w-6xl mx-auto px-6">
+    <button class="bg-purple-600 mt-3 rounded-sm px-3 py-1 text-white font-semibold"  onclick="goBack()">Go back</button>
+    <h1 class="text-4xl font-bold text-center mb-3">
+      Contact Me
+    </h1>
+
+    <p class="text-center text-gray-600 mb-12">
+      Have a project or any questions? Feel free to contact me.
+    </p>
+
+    <div class="grid md:grid-cols-2 gap-10 bg-yellow-100 rounded-xl shadow-lg p-8">
+
+      <!-- Contact Information -->
+      <div>
+        <h2 class="text-2xl font-bold mb-6">
+          Get In Touch
+        </h2>
+
+        <div class="space-y-5">
+
+          <div>
+            <h3 class="font-semibold text-lg">📍 Address</h3>
+            <p class="text-gray-600">
+              Chattogram, Bangladesh
+            </p>
+          </div>
+
+          <div>
+            <h3 class="font-semibold text-lg">📧 Email</h3>
+            <p class="text-gray-600">
+              example@gmail.com
+            </p>
+          </div>
+
+          <div>
+            <h3 class="font-semibold text-lg">📞 Phone</h3>
+            <p class="text-gray-600">
+              +880 1234-567890
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="space-y-5">
+
+        <div>
+          <label class="block mb-2 font-medium">
+            Name
+          </label>
+
+          <input
+            type="text"
+            placeholder="Enter your name"
+            class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          >
+        </div>
+
+        <div>
+          <label class="block mb-2 font-medium">
+            Email
+          </label>
+
+          <input
+            type="email"
+            placeholder="Enter your email"
+            class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          >
+        </div>
+
+        <div>
+          <label class="block mb-2 font-medium">
+            Subject
+          </label>
+
+          <input
+            type="text"
+            placeholder="Subject"
+            class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          >
+        </div>
+
+        <div>
+          <label class="block mb-2 font-medium">
+            Message
+          </label>
+
+          <textarea
+            rows="5"
+            placeholder="Write your message..."
+            class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          ></textarea>
+        </div>
+
+        <button
+          type="submit"
+          class="bg-blue-600 hover:bg-purple-600 hover:scale-80 transition duration-500 text-white px-6 py-3 rounded-lg w-full"
+        >
+          Send Message
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+</section>
+
+<script>
+     const goBack =()=>{
+      window.location.href = "index.html";
+     }
+</script>
+
+</body>
+</html>
